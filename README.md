@@ -1,1 +1,3 @@
+.
 # ghost-repo
+this is 
